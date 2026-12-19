@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consultório — Pâmella Lima Oliveira</title>
+<meta name="description" content="App da nutricionista Pâmella Lima Oliveira">
+<meta name="theme-color" content="#234B38">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Consultório">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  html,body{margin:0;height:100%;background:#234B38}
+  /* O app de verdade roda no Google Apps Script; esta página só dá o ícone e o nome na tela de início */
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#234B38}
+  .carregando{position:fixed;inset:0;display:grid;place-items:center;color:#FFF8EE;font:600 16px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div class="carregando">Abrindo o consultório…</div>
+<iframe src="https://script.google.com/macros/s/AKfycby7WL2z4xxvlNmX-9aNcUzsrsBLSgSXdulmaSuKXaDdXG54b7i71s_dBjL16KTviUBuAw/exec?p=nutri" title="Consultório — app da nutricionista" allow="camera; clipboard-write; fullscreen"></iframe>
+</body>
+</html>
